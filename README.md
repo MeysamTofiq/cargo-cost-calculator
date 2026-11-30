@@ -49,3 +49,13 @@ Python · Flet · JSON
 pip install flet
 python main.py
 ```
+
+---
+
+## ⬇️ دانلود نسخه اجرایی ویندوز (بدون نصب)
+
+فایل EXE آماده را از [بخش Releases](https://github.com/MeysamTofiq/cargo-cost-calculator/releases/latest) دانلود کنید — بدون نیاز به نصب پایتون یا هیچ پیش‌نیازی.
+
+## ⬇️ Download the ready-to-run EXE
+
+Grab the standalone Windows executable from [Releases](https://github.com/MeysamTofiq/cargo-cost-calculator/releases/latest) — no Python installation required.
